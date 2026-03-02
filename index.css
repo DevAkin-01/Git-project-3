@@ -16,3 +16,16 @@ header{
     justify-content: center;
     gap: 10px;
 }
+main{
+    display: grid;
+    justify-content: center;
+    height: 40vh;
+    background-color: aqua;
+    font-size: 40px;
+}
+.p1{
+    margin-left: 90px;
+}
+.p2{
+    margin-left: 150px;
+}
